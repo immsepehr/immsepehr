@@ -1,42 +1,94 @@
-# Hi, I'm Sepehr 👋
+# Hi, I'm Sepehr Goharinia 👋
 
-### Aspiring Software Developer | Python & Django | AI-powered Automation
+### Aspiring Software Developer | Python & Django | AI & Data Automation
 
-I'm building my foundation in software development through hands-on projects, with a current focus on **Python, Django, and web application development**. I'm also interested in AI-powered tools and workflow automation.
+I'm a Psychology student from Iran with a growing interest in software engineering, applied artificial intelligence, and data analysis.
+
+I'm building my technical foundation through hands-on projects, continuous learning, and practical problem-solving. My current focus is Python and Django, while gradually exploring data analysis, backend development, and AI-powered workflow automation.
 
 My long-term goal is to pursue an **Ausbildung as a Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Germany.
 
 ---
 
-## 🛠️ Technologies & Interests
+## 🛠️ Technical Skills & Interests
 
-- **Currently working with:** Python, Django, Git, GitHub
-- **Exploring:** Web development, SQL, AI-powered automation
-- **Interested in:** Backend development, practical software engineering, and workflow automation
+**Currently Working With**
 
-## 🚀 Featured Project
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### [TaskFlow](https://github.com/immsepehr/TaskFlow)
+**Currently Learning & Exploring**
 
-An independent task and project management web application built with **Python and Django**.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-I developed TaskFlow while applying and extending programming concepts I studied through Harvard's CS50P course. It is an independent portfolio project, not an official CS50P assignment.
+**Areas of Interest**
 
-**Highlights**
-- User registration, login, and logout
+- Backend and web application development
+- Data analysis and visualization
+- AI-powered automation and intelligent workflows
+- Software engineering and problem-solving
+
+---
+
+## 🚀 Projects
+
+### 1. TaskFlow
+**Django-based Project & Task Management Application**
+
+[View Repository](https://github.com/immsepehr/TaskFlow)
+
+An independent web application built with Python and Django to manage projects and tasks.
+
+**Key Features**
+- User registration, authentication, and authorization
 - Project and task management (CRUD)
 - User-specific data access and ownership
 - Task search, filtering, and pagination
 - Dashboard interface
 - Automated tests
-- Deployment-oriented configuration with environment variables and WhiteNoise
+- Environment-based configuration and static file handling with WhiteNoise
 
-See the [repository](https://github.com/immsepehr/TaskFlow) for setup instructions and implementation details.
+### 2. AI-Automation-Hub
+**AI-Powered Workflow Automation**
+
+*Planned Project*
+
+A collection of practical automation workflows and AI-powered agents built with n8n.
+
+**Planned Focus**
+- Workflow automation
+- AI integrations and intelligent agents
+- API-based integrations
+- Practical productivity solutions
+
+### 3. EduMetrics
+**Educational Data Analysis Platform**
+
+*Planned Project*
+
+A Python-based project focused on exploring and analyzing educational data.
+
+**Planned Focus**
+- Data processing with Pandas
+- Statistical analysis
+- Data visualization with Matplotlib
+- Insights from educational datasets
+
+---
 
 ## 🎓 Certifications
 
 - [**CS50's Introduction to Programming with Python (CS50P)**](https://cs50.harvard.edu/certificates/fd1a7db6-1895-457e-a467-747952b8b9ce) — Harvard University (2024)
 - [**CS50x Puzzle Day 2025**](https://cs50.harvard.edu/certificates/1163f69c-b2e0-4882-8f32-1019d8385427) — Solved 9/9 Puzzles — Harvard University (2025)
+
+---
 
 ## 🌍 Languages
 
@@ -44,10 +96,16 @@ See the [repository](https://github.com/immsepehr/TaskFlow) for setup instructio
 - **English:** B2/C1 (self-assessed)
 - **German:** Currently learning (Target: B1/B2)
 
+---
+
 ## 🇩🇪 Über mich
 
-Ich bin angehender Softwareentwickler und interessiere mich besonders für Python, Django und KI-gestützte Automatisierung. Zurzeit erweitere ich meine Programmierkenntnisse durch praktische Projekte und beschäftige mich mit der Entwicklung von Webanwendungen und der Automatisierung von Arbeitsabläufen. Mein langfristiges Ziel ist eine Ausbildung zum **Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Deutschland. Ich lege großen Wert auf kontinuierliches Lernen, praktische Erfahrungen und saubere Softwareentwicklung.
+Ich studiere Psychologie und interessiere mich besonders für Softwareentwicklung, Python, Datenanalyse und KI-gestützte Automatisierung.
+
+Mein langfristiges Ziel ist eine Ausbildung zum **Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Deutschland.
+
+Ich erweitere meine Kenntnisse durch praktische Projekte und kontinuierliches Lernen. Dabei lege ich besonderen Wert auf strukturiertes Denken, praktische Erfahrungen und die Entwicklung zuverlässiger Softwarelösungen.
 
 ---
 
-*Always learning, building, and improving — one project at a time.*
+*Learning, building, and improving — one project at a time.*
