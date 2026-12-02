@@ -4,7 +4,7 @@
 
 I'm building my foundation in software development through hands-on projects, with a current focus on **Python, Django, and web application development**. I'm also interested in AI-powered tools and workflow automation.
 
-My long-term goal is to pursue an **Ausbildung as a Fachinformatiker für Anwendungsentwicklung** in Germany.
+My long-term goal is to pursue an **Ausbildung as a Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Germany.
 
 ---
 
@@ -41,11 +41,11 @@ See the [repository](https://github.com/immsepehr/TaskFlow) for setup instructio
 
 - **Persian:** Native
 - **English:** B2/C1 (self-assessed)
-- **German:** A1 — working toward B2
+- **German:** Currently learning (Target: B1/B2)
 
 ## 🇩🇪 Über mich
 
-Ich bin angehender Softwareentwickler und interessiere mich besonders für Python, Django und KI-gestützte Automatisierung. Zurzeit erweitere ich meine Programmierkenntnisse durch praktische Projekte und beschäftige mich mit der Entwicklung von Webanwendungen und der Automatisierung von Arbeitsabläufen. Mein langfristiges Ziel ist eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung in Deutschland. Ich lege großen Wert auf kontinuierliches Lernen, praktische Erfahrungen und saubere Softwareentwicklung.
+Ich bin angehender Softwareentwickler und interessiere mich besonders für Python, Django und KI-gestützte Automatisierung. Zurzeit erweitere ich meine Programmierkenntnisse durch praktische Projekte und beschäftige mich mit der Entwicklung von Webanwendungen und der Automatisierung von Arbeitsabläufen. Mein langfristiges Ziel ist eine Ausbildung zum **Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Deutschland. Ich lege großen Wert auf kontinuierliches Lernen, praktische Erfahrungen und saubere Softwareentwicklung.
 
 ---
 
