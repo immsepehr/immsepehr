@@ -35,7 +35,8 @@ See the [repository](https://github.com/immsepehr/TaskFlow) for setup instructio
 
 ## 🎓 Certifications
 
-- **CS50's Introduction to Programming with Python (CS50P)** — Harvard University
+- [**CS50's Introduction to Programming with Python (CS50P)**](https://cs50.harvard.edu/certificates/1163f69c-b2e0-4882-8f32-1019d8385427) — Harvard University (2024)
+- [**CS50x Puzzle Day 2025**](https://cs50.harvard.edu/certificates/fd1a7db6-1895-457e-a467-747952b8b9ce) — Solved 9/9 Puzzles — Harvard University (2025)
 
 ## 🌍 Languages
 
