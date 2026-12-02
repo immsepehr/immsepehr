@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Sepehr 👋
 
-<!--
-**immsepehr/immsepehr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Python & Django | AI-powered Automation
 
-Here are some ideas to get you started:
+I'm building my foundation in software development through hands-on projects, with a current focus on **Python, Django, and web application development**. I'm also interested in AI-powered tools and workflow automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My long-term goal is to pursue an **Ausbildung as a Fachinformatiker für Anwendungsentwicklung** in Germany.
+
+---
+
+## 🛠️ Technologies & Interests
+
+- **Currently working with:** Python, Django, Git, GitHub
+- **Exploring:** Web development, SQL, AI-powered automation
+- **Interested in:** Backend development, practical software engineering, and workflow automation
+
+## 🚀 Featured Project
+
+### [TaskFlow](https://github.com/immsepehr/TaskFlow)
+
+An independent task and project management web application built with **Python and Django**.
+
+I developed TaskFlow while applying and extending programming concepts I studied through Harvard's CS50P course. It is an independent portfolio project, not an official CS50P assignment.
+
+**Highlights**
+- User registration, login, and logout
+- Project and task management (CRUD)
+- User-specific data access and ownership
+- Task search, filtering, and pagination
+- Dashboard interface
+- Automated tests
+- Deployment-oriented configuration with environment variables and WhiteNoise
+
+See the [repository](https://github.com/immsepehr/TaskFlow) for setup instructions and implementation details.
+
+## 🎓 Certifications
+
+- **CS50's Introduction to Programming with Python (CS50P)** — Harvard University
+
+## 🌍 Languages
+
+- **Persian:** Native
+- **English:** B2/C1 (self-assessed)
+- **German:** A1 — working toward B2
+
+## 🇩🇪 Über mich
+
+Ich bin angehender Softwareentwickler und interessiere mich besonders für Python, Django und KI-gestützte Automatisierung. Zurzeit erweitere ich meine Programmierkenntnisse durch praktische Projekte und beschäftige mich mit der Entwicklung von Webanwendungen und der Automatisierung von Arbeitsabläufen. Mein langfristiges Ziel ist eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung in Deutschland. Ich lege großen Wert auf kontinuierliches Lernen, praktische Erfahrungen und saubere Softwareentwicklung.
+
+---
+
+*Always learning, building, and improving — one project at a time.*
