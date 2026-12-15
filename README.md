@@ -28,7 +28,7 @@ My next goal is to pursue an Ausbildung as a **Fachinformatiker (Systemintegrati
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Networking](https://img.shields.io//badge/Networking-00599C?style=flat-square&logo=cisco&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-00599C?style=flat-square&logo=cisco&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Areas of Interest**
