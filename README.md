@@ -105,7 +105,7 @@ A Python-based project focused on exploring and analyzing educational data.
 
 Ich studiere Psychologie und bringe dadurch ein starkes analytisches Verständnis für menschliches Verhalten und Daten mit. Meine wahre Leidenschaft gilt jedoch der Softwareentwicklung, Python, Datenanalyse und KI-gestützter Automatisierung.
 
-Mein nächstes Ziel ist eine Ausbildung zum **Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse / Systemintegration)** in Deutschland.
+Mein nächstes Ziel ist eine Ausbildung zum **Fachinformatiker ( Systemintegration / Anwendungsentwicklung / Daten- und Prozessanalyse)** in Deutschland.
 
 Durch zertifizierte Kurse (u. a. Harvard CS50P) und eigene Praxisprojekte erweitere ich kontinuierlich meine technischen Kenntnisse. Dabei lege ich besonderen Wert auf strukturiertes Denken, sauberen Code und zuverlässige Softwarelösungen.
 
