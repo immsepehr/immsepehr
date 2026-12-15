@@ -6,7 +6,7 @@ I'm a Psychology student from Iran with a growing interest in software engineeri
 
 I'm building my technical foundation through hands-on projects, continuous learning, and practical problem-solving. My current focus is Python and Django, while gradually exploring data analysis, backend development, and AI-powered workflow automation.
 
-My long-term goal is to pursue an **Ausbildung as a Fachinformatiker (Anwendungsentwicklung / Daten- und Prozessanalyse)** in Germany.
+My next goal is to pursue an Ausbildung as a **Fachinformatiker (Systemintegration / Daten- und Prozessanalyse / Anwendungsentwicklung)** in Germany.
 
 ---
 
